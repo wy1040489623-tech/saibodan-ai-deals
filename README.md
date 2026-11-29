@@ -2,23 +2,23 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-11-28** · 可用福利 **172** 条
+**今日：2026-11-29** · 可用福利 **177** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-11-28.json](data/2026-11-28.json)
+- 今日数据：[data/2026-11-29.json](data/2026-11-29.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| 武汉白鹿 | 武汉白鹿（BaiLu）：免费开放平台，含 bailu-2.8 / 2.9-preview 与多模态能力 | 免费开放 bailu-2.8（对标 Opus 5）/ bailu-2.9-preview（对标 Fable 5.1）API 及生图、生视频、音乐、声音克隆能力 | 开放测试期持续有效，具体额度随平台规则调整 |
-| DeepAI | DeepAI Code：免费桌面端 AI 编程助手（12 款模型不限量 + 每日 250 Theos） | 12 款模型不限量免费使用 + 免费账号每日最高 250 Theos 用于 16 款前沿模型（如 Claude Fable 5.2 约 20 Theos/次、GPT-6 Astra 约 50 Theos/次） | 长期有效（官方未给截止日）；每日 250 Theos 自上次发放起 24 小时刷新，未使用不结转 |
+| Phrasence | Phrasence Share & Earn：发布公开教程/案例换 1,000–10,000 Credits | 每条审核通过的内容奖励 1,000–10,000 credits（官方参考价值约 US$10–US$100），7 天内最多提交 3 条 | 官方页未写截止日（表述为 current campaign reward），按长期活动口径记录 |
+| 智谱 AutoClaw | 智谱 AutoClaw 新用户注册领 2 亿 Tokens | 5000 积分，约合 5000 万 tokens；2 亿 tokens，官方标注价值 120 元；每月登录领积分 Lite 5,000 / Pro 10,000 / Max 26,000，并享 GLM 5.4 的 150% 额度 | 官方未给活动截止日；积分发放后 7 天内有效 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（172 条可用）。
+见 [DEALS.md](DEALS.md)（177 条可用）。
 
 ## 怎么用
 
