@@ -1,36 +1,28 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
-  "title": "可灵黄金会员新客 7 天 ¥5.99 试用；Docker Cloud Sandboxes 有 $250 算力额度可领【赛博鸡蛋】",
-  "headline": "可灵 AI 黄金会员新客首购 7 天 ¥5.99、试用后首月 ¥46（需付费）；Docker Cloud Sandboxes 登录后领 $250 算力额度，按 $0.07/小时约合 3,571 沙箱小时、长期有效",
+  "date": "2026-12-04",
+  "title": "MiniMax M Plan 增第四档 Scale（额度 33 倍），文本模型加 M4、Go 档也能用 H3 Image【赛博鸡蛋】",
+  "headline": "MiniMax M Plan 个人订阅官方页面现分 Go、Explore、Build、Scale 四档，新增的 Scale 额度为 Go 的 33 倍、所有模型仅受周额度限制；文本模型新增 M4，最便宜的 Go 档也能用 H3 Image 图像模型，需付费订阅",
   "counts": {
-    "new": 2,
-    "changed": 8,
-    "ended": 3,
-    "rawOffers": 230,
-    "rawActive": 189,
-    "families": 212,
-    "familiesActive": 180,
-    "listable": 180,
-    "cn": 49,
-    "global": 131
+    "new": 3,
+    "changed": 14,
+    "ended": 6,
+    "rawOffers": 235,
+    "rawActive": 185,
+    "families": 216,
+    "familiesActive": 176,
+    "listable": 176,
+    "cn": 52,
+    "global": 124
   },
   "highlights": [
     {
-      "name": "可灵 AI 黄金会员新客 3 折试用：7 天 ¥5.99，试用后首月 ¥46",
-      "platform": "快手可灵",
-      "value": "7 天 ¥5.99 试用（送 200 灵感值）；试用后首月 ¥46、后续 ¥58/月，每月 660 灵感值，含 1080p/4K 视频生成、作品去品牌水印、生成内容可商用",
-      "conditions": "仅限新客首购（首购优惠仅 1 次）：选择连续包月开通黄金会员，前端价 ¥5.99/7天，试用 7 天后自动续费；包月可随时取消；模型优惠与会员权益以登录后页面当日显示为准",
-      "expires": "官方未写活动截止日；首购优惠仅 1 次，试用 7 天后自动续费",
-      "entry": "https://app.klingai.com/cn/membership/membership-plan"
-    },
-    {
-      "name": "Docker Cloud Sandboxes：$250 算力领取额度（按 $0.07/小时计费）",
-      "platform": "Docker",
-      "value": "$250 云沙箱算力额度（按 $0.07/小时约合 3,571 沙箱小时）；本地 Sandboxes $0 免费，含每个沙箱独立 Docker Engine、自带模型 Key",
-      "conditions": "需登录 Docker 账号（页面标注 sbx login）后在定价页领取；Cloud Sandboxes 按 $0.07/小时按量计费、无订阅费，暂停的沙箱不计费；本地 Sandboxes $0 免费、可商用、无需 Docker Desktop；官方页未公布额度有效期与适用账号限制",
-      "expires": "官方未写额度有效期；Cloud Sandboxes 按量计费，暂停中的沙箱不产生费用",
-      "entry": "https://www.docker.com/pricing/"
+      "name": "MiniMax M Plan 个人订阅（原 Token Plan）",
+      "platform": "MiniMax",
+      "value": "个人多模态订阅：文本 M4 与 M3.1 Flash 四档可用，H3 Image 图像四档可用，H3 视频仅 Explore、Build、Scale 可用；额度 Explore 为 Go 的 3 倍、Build 12 倍、Scale 33 倍",
+      "conditions": "开放平台账号、个人订阅；Go 档不含视频模型，H3 视频仅 Explore、Build、Scale 可用；额度相对 Go 为 Explore 3 倍、Build 12 倍、Scale 33 倍，Scale 档所有模型仅受周额度限制；图片模型 H3 Image 四档均可用（Explore 起另有 H3 Image Highspeed）；订阅后可用 MiniMax Code，或用 M Plan 的 API Key 接入 Claude Code、Codex、Cursor 等工具",
+      "expires": "Token Plan 已停止售卖；M Plan 官方未写截止日",
+      "entry": "https://platform.minimaxi.com/user-center/payment/token-plan"
     }
   ],
   "library": [
@@ -43,7 +35,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期有效；夜间畅用与庆双节限时活动已于 2026-10-07 结束并从官方概览页下线；GLM-5.3-Flash 抵扣减半的限时活动为 2026-11-24 至 2026-12-24",
       "entry": "https://docs.bigmodel.cn/cn/coding-plan/overview"
     },
@@ -56,7 +48,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-04",
       "expires": "免费模型清单随官方调整",
       "entry": "https://bigmodel.cn/console/modelcenter/square"
     },
@@ -69,7 +61,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "自开通百炼/模型发布/申请通过之日起 90 天内（以较晚者为准）；到期或耗尽后不补发、不延期、不重置",
       "entry": "https://bailian.console.aliyun.com/"
     },
@@ -82,7 +74,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "活动结束时间另行公告；每笔 Credits 领取后 30 天内有效",
       "entry": "https://www.aliyun.com/benefit/scene/qoder"
     },
@@ -95,7 +87,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "deepseek-v4.1-flash 至 2027-01-31 23:59:59（11-25 起升级为 3 折口径）；glm-5.4 至 2026-12-07 23:59:59；deepseek-v4.1-flash-economy、kimi-k2.8-preview 官方标注「长期」；kimi-k3.1-pro 至 2027-01-31 23:59:59；Auto 模式至 2027-03-31 23:59:59；kimi-k3、glm-5.2、deepseek-v4-pro、kimi-k2.6、kimi-k2.7-code 等档已结束",
       "entry": "https://www.volcengine.com/activity/codingplan"
     },
@@ -108,7 +100,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "折扣政策以页面为准",
       "entry": "https://cloud.baidu.com/product/codingplan.html"
     },
@@ -121,7 +113,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "券有效期一个月",
       "entry": "https://console.bce.baidu.com/qianfan/overview"
     },
@@ -134,7 +126,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "Token Plan 已停止售卖；M Plan 官方未写截止日",
       "entry": "https://platform.minimaxi.com/user-center/payment/token-plan"
     },
@@ -147,7 +139,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费模型长期开放，官方会调整名单",
       "entry": "https://cloud.siliconflow.cn/models"
     },
@@ -160,8 +152,8 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "活动页时效强：热门活动主卡（activityId 16611，链接 cloud.tencent.com/act/pro/double11-202611）当日 HTTP 原文明文 endTime「2026-11-30 23:59:59」；上期登记的采购季活动（activityId 16446，endTime 2026-10-31 23:59:59）已不在页面；上云大礼包（个人专享/全员福利）活动时间「即日起 - 11.30」、规则文本「即日起至2026-11-30 23:59:59」，较上期 10.31 展期；页面倒计时 DOM 在静态 HTML 里仍是 00 天 00 时 00 分（脚本未渲染），不能据此判断活动已结束；部分上云大礼包券位在配置里直接标「活动不可用」，与领券中心多张券标「优惠券已抢完」一致，不能写成还能领；其余活动逐项状态官方页未给，出片前必须重开活动页确认",
+      "verifiedAt": "2026-12-04",
+      "expires": "热门活动主卡（activityId 16611）今日 HTTP 原文明文 endTime 已改为「2026-12-31 23:59:59」（台账原记 11-30）；个企同享代金券子规则仍写「即日起至2026-11-30 23:59:59」；页面倒计时 DOM 仍为 00 天 00 时 00 分（脚本未渲染），部分上云大礼包券位仍标「活动不可用」；其余活动逐项状态官方页未给，出片前必须重开活动页确认",
       "entry": "https://cloud.tencent.com/act"
     },
     {
@@ -173,7 +165,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "领取截止日与额度有效期官方公开页面未标注；模型广场仅标「限时6折」",
       "entry": "https://maas.xfyun.cn/modelSquare/base/2628905721051136"
     },
@@ -182,12 +174,12 @@
       "name": "OpenCode Go 低价订阅",
       "platform": "OpenCode",
       "listName": "OpenCode",
-      "listText": "OpenCode Go：$10/月含 32 款模型配额（今日新增 HungerG，限时免费），含限时免费开放模型",
+      "listText": "OpenCode Go：$10/月含 29 款模型配额（Hy4 flash 转付费，Beam Contributor / Iceman Contributor Free 限时免费）",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "Beam Free、Hy4 flash Free 与 Iceman Contributor Free 均标注 limited time 限时免费但未给具体日期；Gemini 4 Argon 的 50% 折扣有效至 2026 年 11 月 30 日",
+      "verifiedAt": "2026-12-04",
+      "expires": "Beam Contributor、Iceman Contributor Free 均标 limited time 限时免费但未给具体日期；页面已不再出现 Gemini 4 Argon 五折（台账原记截止 2026-11-30 已过）",
       "entry": "https://opencode.ai/go"
     },
     {
@@ -195,12 +187,12 @@
       "name": "OpenCode Console 按量付费与限时免费模型",
       "platform": "OpenCode",
       "listName": "OpenCode",
-      "listText": "Console 按量成本价转售，官方文档列 12 款限时免费模型（含 Big Pickle、Tidepool Alpha Free、Seaglass Alpha Free、DeepSeek V4.1 Flash Free）；GLM-5.3 与 DeepSeek V4.1 Flash 60% off，Gemini 4 Argon/Carbon 5 折至 11-30",
+      "listText": "Console 按量成本价转售，官方文档列 11 款限时免费模型（含 Big Pickle、Tidepool Alpha Free、Seaglass Alpha Free、DeepSeek V4.1 Flash Free）；GLM-5.3 与 DeepSeek V4.1 Flash 60% off",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "按量长期有效；Gemini 4 Argon 5 折至 2026 年 11 月 30 日、Gemini 3.8/3.7/3.6 Flash 5 折至 12 月 31 日；各免费模型为 limited-time",
+      "verifiedAt": "2026-12-04",
+      "expires": "按量长期有效；页面仍标 Gemini 4 Carbon/Argon 与 Gemini 3.8/3.7/3.6 Flash 5 折（原标 11-30 / 12-31 截止）；各免费模型为 limited-time",
       "entry": "https://opencode.ai/zen"
     },
     {
@@ -208,25 +200,25 @@
       "name": "OpenAI 部分模型限时促销价",
       "platform": "OpenAI",
       "listName": "OpenAI",
-      "listText": "部分模型限时促销价：GPT-5.6 Sol 到 11-30、GPT-6 Astra for Law 至少到 12-31",
+      "listText": "部分模型限时促销价：GPT-6 Astra for Law 等 7 个模型至少到 12-31（GPT-5.6 Sol 促销已于 11-30 结束）",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "GPT-5.6 Sol 促销至 2026-11-30；GPT-6 Astra for Law 至少到 2026-12-31",
+      "verifiedAt": "2026-12-04",
+      "expires": "2026-12-31（7 个模型促销价至少持续到该日；GPT-5.6 Sol 的促销已于 11-30 结束，明细见摘要）",
       "entry": "https://platform.openai.com/"
     },
     {
       "id": "google-student-ai-pro",
-      "name": "学生 12 个月 Google AI Plus（400 GB）免费试用 + AI Pro 学生折扣与学生套装",
-      "platform": "Google",
-      "listName": "Google",
-      "listText": "学生福利：美国以外在校生可免费领 12 个月 Google AI Plus（400 GB），另可享 AI Pro 学生折扣价与 AI Pro＋YouTube Premium 学生套装（最长 4 年）",
+      "name": "Google 学生 12 个月 AI Pro / AI Plus 优惠（按地区开放）",
+      "platform": "Google 学生",
+      "listName": "Google 学生",
+      "listText": "美区 18+ 在校大学生可免费用 1 年 Google AI Pro（4 倍额度、5 TB），海外部分地区按当地口径提供 AI Plus，需 SheerID 验证并绑支付方式",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "官方帮助页未写统一截止日；12 个月 AI Plus 试用一次性发放，升级付费后不可再领；AI Pro 学生折扣价与学生套装最长连续 4 年、每年复验学生身份",
+      "verifiedAt": "2026-12-04",
+      "expires": "2026-12-31 前兑换；免费期一年，资格每年重新验证",
       "entry": "https://one.google.com/ai-student"
     },
     {
@@ -238,7 +230,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日；免费层长期提供，官方调整模型与限速时更新",
       "entry": "https://aistudio.google.com/"
     },
@@ -251,7 +243,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期政策",
       "entry": "https://dash.cloudflare.com/?to=/:account/workers-ai"
     },
@@ -260,11 +252,11 @@
       "name": "OpenRouter 免费模型与免费档限速",
       "platform": "OpenRouter",
       "listName": "OpenRouter",
-      "listText": "当天 10 个 :free 免费模型（零价共 13 个），免费档 20 次/分、50 次/天，充值满 10 credits 升至 1,000 次/天",
+      "listText": "当天 10 个 :free 免费模型（零价共 13 个，flint 已升到 v1.1），免费档 20 次/分、50 次/天，充值满 10 credits 升至 1,000 次/天",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费模型名单动态变化",
       "entry": "https://openrouter.ai/models?max_price=0"
     },
@@ -277,7 +269,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期",
       "entry": "https://console.groq.com/keys"
     },
@@ -290,7 +282,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "最长 12 个月有效期，政策以官方定价页为准",
       "entry": "https://chat.mistral.ai/upgrade/student"
     },
@@ -299,11 +291,11 @@
       "name": "GitHub Copilot 免费档",
       "platform": "GitHub",
       "listName": "GitHub",
-      "listText": "Copilot 免费档每月 2,000 次补全，含 Haiku 4.5、GPT-5 mini 与 Fusion Standard，支持 CLI 与 agent 模式（用量受限）",
+      "listText": "Copilot 免费档每月 2,000 次补全，chat/agent 用量受限，仅能自动选模型（池内含 Haiku 4.5、Gemini 4 Hydrogen、GPT-5.6）",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方本页未写截止日",
       "entry": "https://github.com/settings/copilot"
     },
@@ -316,7 +308,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "学生身份验证有效期 2 年，到期后需重新验证学生身份",
       "entry": "https://github.com/education"
     },
@@ -329,7 +321,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期",
       "entry": "https://zed.dev/download"
     },
@@ -342,7 +334,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未标截止日期",
       "entry": "https://devin.ai/"
     },
@@ -355,7 +347,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "激活后 12 个月",
       "entry": "https://azure.microsoft.com/zh-cn/free/students/"
     },
@@ -368,7 +360,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期",
       "entry": "https://cline.bot/"
     },
@@ -381,7 +373,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写固定截止日；未使用的重置按优惠上标注的日期时间过期，具体以「设置 > 使用情况」显示为准。",
       "entry": "https://claude.ai/"
     },
@@ -394,7 +386,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "注册后7天试用到期；赠送AI积分随试用结束失效，未公布整体活动截止日。",
       "entry": "https://www.powtoon.com/"
     },
@@ -407,7 +399,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定位长期校园项目，变化会在官网公布；个人会员期限未在页面说明，需学校项目确认。",
       "entry": "https://www.capcut.com/newsroom/capcut-creative-campus"
     },
@@ -420,7 +412,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "页面写「never expires」（Credits 不过期）；活动截止日页面未写",
       "entry": "https://z.ai/subscribe?invitedialog=true"
     },
@@ -429,12 +421,12 @@
       "name": "阿里云 AI 用量加速计划（百炼达量返券）",
       "platform": "阿里云",
       "listName": "阿里云",
-      "listText": "阿里云 AI 用量加速计划：新老同享达量后返，月度实付 ≥10 元起分档返百炼券+AI 新品券，最高 50 元+50 元，活动到 11-30",
+      "listText": "阿里云 AI 用量加速计划：新老同享达量后返，月度实付 ≥10 元起分档返百炼券+AI 新品券，最高 50 元+50 元，本期活动 2026-12-01 至 2027-03-31",
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-11-30（本期活动时间 2026-09-01 至 2026-11-30，具体以页面时间为准）",
+      "verifiedAt": "2026-12-04",
+      "expires": "2027-03-31（本期活动时间 2026-12-01 至 2027-03-31，具体以页面时间为准）",
       "entry": "https://www.aliyun.com/benefit/client/maas"
     },
     {
@@ -446,7 +438,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日",
       "entry": "https://cloud.comfy.org/"
     },
@@ -459,7 +451,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方公开页未写截止日",
       "entry": "https://www.aliyun.com/benefit"
     },
@@ -472,22 +464,22 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "在校期间有效、每年续期；Student Pack 到期后两年内 JetBrains 产品 40% 折扣（登录自动生效）；AI 试用时长官方未写",
       "entry": "https://www.jetbrains.com/academy/student-pack/"
     },
     {
       "id": "cursor-hobby-free",
-      "name": "Cursor 免费档",
-      "platform": "Cursor",
-      "listName": "Cursor",
-      "listText": "Cursor 免费档：$0/月含有限 AI 用量（智能体与聊天请求次数有限），常设有效",
+      "name": "Grok Build 免费档（原 Cursor）",
+      "platform": "Grok Build",
+      "listName": "Grok Build",
+      "listText": "Grok Build（原 Cursor）免费档：$0/月含有限 AI 用量（聊天与智能体请求次数有限），Plus $8、Premium $30 起",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "常设免费档，官方未写截止日",
-      "entry": "https://www.cursor.com/"
+      "entry": "https://grok.com/pricing"
     },
     {
       "id": "anthropic-sonnet5-standard-price",
@@ -498,7 +490,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定价页（2026-11-25 复核）列 Claude Sonnet 5 输入 $2 / MTok、输出 $10 / MTok、缓存读取 $0.20 / MTok 为现行标准价，页面未写任何调价时间表",
       "entry": "https://console.anthropic.com/"
     },
@@ -511,8 +503,8 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "AI 资源包自申请成功之日起 6 个月有效；二期（2026-07-01 ~ 2026-12-31）额度表为 Token 10 亿 / 图片 10 万张，但二期两个生图模型 HY-Image-3.0-Plus-4090-Tob-v1.0、HY-Image-v3.0-I2I-ToB-v1.0.1 将于 2026-12-01 0 点下线，接替的 hy-image-v3.5-preview 已上线、赠送的生图额度可直接抵扣但调用方式与混元生图 3.0 不同、需手动适配；文本模型 hy4-preview 将于 2026-12-07 0 点下线，调用会自动切换至 hy4 并按 hy4 计费；一期存量报名用户自动补发 9 亿 Token + 9 万张图片额度（自补发之日起 6 个月有效，预计 7 月 1 日分批到账，环境已删除不补）；官方写「如有调整将提前 15 日更新公告」",
+      "verifiedAt": "2026-12-04",
+      "expires": "AI 资源包自申请成功之日起 6 个月有效；二期（2026-07-01 ~ 2026-12-31）额度表为 Token 10 亿 / 图片 10 万张；二期两个生图模型 HY-Image-3.0-Plus-4090-Tob-v1.0、HY-Image-v3.0-I2I-ToB-v1.0.1 已于 2026-12-01 0 点下线，接替的 hy-image-v3.5-preview 调用方式不同、需手动适配；文本模型 hy4-preview 2026-12-07 0 点下线后自动切 hy4，hy3 2026-12-30 0 点下线后自动切 hy4-flash；一期存量报名用户自动补发 9 亿 Token + 9 万张图片额度（自补发起 6 个月有效，环境已删除不补）；官方写「如有调整将提前 15 日更新公告」",
       "entry": "https://tcb.cloud.tencent.com/"
     },
     {
@@ -524,20 +516,33 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方写「即日起开始，结束时间以活动官网通知为准」；优惠券有效期 1 年，自领取之日起算，到期未使用金额作废",
       "entry": "https://university.aliyun.com/"
+    },
+    {
+      "id": "aliyun-qwenwork-free-credits",
+      "name": "阿里云 千问办公 新注册积分与每日登录积分",
+      "platform": "阿里云权益中心",
+      "listName": "阿里云权益中心",
+      "listText": "千问办公：新注册 2,000 积分，每日登录送 100 积分",
+      "region": "cn",
+      "status": "active",
+      "valueTier": "",
+      "verifiedAt": "2026-12-04",
+      "expires": "官方权益页（aliyun.com/benefit）2026-12-03 仍在架「千问办公 免费体验」卡：新注册 2,000 积分 + 每日登录送 100 积分，卡片未写截止日期",
+      "entry": "https://www.aliyun.com/benefit"
     },
     {
       "id": "aliyun-meoo-free-credits",
       "name": "阿里云秒悟（Meoo）新注册积分与每日登录积分",
       "platform": "阿里云权益中心",
       "listName": "阿里云权益中心",
-      "listText": "秒悟（Meoo）：注册送 5,000 积分、每日登录再送 2,000 积分，定位网页应用与小程序极速生成",
+      "listText": "秒悟（Meoo）：注册送 5,000 积分起、每日登录再送 500 积分起，定位网页应用与小程序极速生成",
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方卡片未写截止日",
       "entry": "https://www.aliyun.com/benefit/scene/meoo"
     },
@@ -550,7 +555,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方文档未写截止日；脚本调参免费额度长期保留（开通付费后仍保留），Notebook 100 小时标「限时免费」",
       "entry": "https://ai.baidu.com/ai-doc/EASYDL/il2tvkloe"
     },
@@ -563,7 +568,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "试用 30 天，官方未给固定截止日；到期未购买则自动到期，私有仓库的 Secret Protection 与 Code Security 功能关闭",
       "entry": "https://github.com/settings/organizations"
     },
@@ -576,7 +581,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "页面为「智享 AI · 特惠活动」版本，标「Token Plan 低至 5 折」，官方未写起止日期",
       "entry": "https://www.aliyun.com/benefit"
     },
@@ -589,7 +594,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方产品页未写截止日，也未写额度有效期",
       "entry": "https://cloud.tencent.com/product/tokenhub"
     },
@@ -602,7 +607,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费资源包有效期 1 年，自开通服务之日起算，1 年内未使用完过期作废；官方未写领取截止日",
       "entry": "https://cloud.tencent.com/product/hunyuan"
     },
@@ -615,7 +620,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "激活后 30 天到期",
       "entry": "https://cloud.cerebras.ai/"
     },
@@ -628,7 +633,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写活动截止日；1,000 次调用是按月计算的上限，不是限期活动",
       "entry": "https://dashboard.cohere.com/api-keys"
     },
@@ -641,7 +646,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定价页未写截止日",
       "entry": "https://platform.moonshot.cn/console/api-keys"
     },
@@ -650,12 +655,12 @@
       "name": "ElevenLabs Creator 首月 5 折（$11/月）",
       "platform": "ElevenLabs",
       "listName": "ElevenLabs",
-      "listText": "Creator 首月 $11（原 $22），黑五年付首年 $99（之后 $220/年，至 12-01），含 12.1 万 credits 与专业声音克隆；Starter 首月 $1 档仍在售",
+      "listText": "Creator 首月 $11（原 $22），含 12.1 万 credits 与专业声音克隆；Starter 首月 $1 档在售至 12-15（黑五年付首年 $99 的活动已于 12-01 结束）",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "首月 $11 促销官方页未写截止时间；黑五活动页面写「ends on December 1st」「Until Dec 1」，即 2026-12-01；次月起恢复 $22/月，次年起恢复 $220/年",
+      "verifiedAt": "2026-12-04",
+      "expires": "首月 $11 促销官方页未写截止时间；黑五首年 $99 活动已于 2026-12-01 结束、页面不再显示；次月起恢复 $22/月，次年起恢复 $220/年",
       "entry": "https://elevenlabs.io/sign-up"
     },
     {
@@ -667,7 +672,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "一次性发放的 125 credits 官方明确写 does not expire；官方未写领取截止日",
       "entry": "https://app.runwayml.com/"
     },
@@ -680,7 +685,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写活动截止日；credits 每月刷新，Free 档不跨月结转",
       "entry": "https://www.firecrawl.dev/app"
     },
@@ -693,7 +698,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方帮助页写「大多数试用期为 14 或 30 天，视具体优惠而定」；未给统一截止日",
       "entry": "https://app.notion.com/signup"
     },
@@ -706,22 +711,9 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日",
       "entry": "https://build.nvidia.com/"
-    },
-    {
-      "id": "supermaven-free-tier",
-      "name": "Supermaven Free Tier 永久免费代码补全",
-      "platform": "Supermaven",
-      "listName": "Supermaven",
-      "listText": "Supermaven 永久免费档：VS Code/JetBrains/Neovim 超低延迟代码补全，免信用卡",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "永久有效（官方 Free Tier 长期免费）",
-      "entry": "https://supermaven.com/"
     },
     {
       "id": "tavily-researcher-free",
@@ -732,7 +724,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期；每月 1 日重置额度",
       "entry": "https://app.tavily.com/"
     },
@@ -745,7 +737,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "永久有效（$0 forever）",
       "entry": "https://orshot.com/pricing"
     },
@@ -758,8 +750,8 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-12-31 23:59（今日页面原文「2026年8月13日 00:00 – 2026年12月31日 23:59」）；部分新客首单 0.1 元秒杀商品今日标「截止到11月30日」（台账原记 11-14）；免费 1000 万 Token 到账后 30 天有效",
+      "verifiedAt": "2026-12-04",
+      "expires": "2026-12-31 23:59（今日页面原文「2026年8月13日 00:00 – 2026年12月31日 23:59」）；部分新客首单 0.1 元秒杀商品今日标「截止到12月15日」；免费 1000 万 Token 到账后 30 天有效",
       "entry": "https://www.scnet.cn/home/subject/maas/index.html"
     },
     {
@@ -771,7 +763,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方称完整 Affinity 体验永久免费；官网未标促销截止日期。",
       "entry": "https://www.affinity.studio/get-affinity"
     },
@@ -784,7 +776,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定价页未写套餐促销截止日，也未写免费模型的结束日期",
       "entry": "https://commandcode.ai/"
     },
@@ -797,7 +789,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方公告未写领取截止日与免费额度有效期",
       "entry": "https://aws.amazon.com/free/"
     },
@@ -810,7 +802,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "赠额自发放日起 3 个月有效；官方写明预览期自 2026 年 10 月开始、持续至 12 月 31 日",
       "entry": "https://www.plaud.ai/"
     },
@@ -823,7 +815,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "发布推广期内限时免费，官方未公布具体截止日期",
       "entry": "https://vercel.com/changelog/reflection-ai-beam-now-available-on-ai-gateway-for-free"
     },
@@ -836,7 +828,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止；以 GET /v1/models 实时清单为准",
       "entry": "https://developer.amd.com.cn/radeon/tokenfactory"
     },
@@ -849,7 +841,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "公测期免费开放，付费档位即将上线",
       "entry": "https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0"
     },
@@ -862,7 +854,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "无到期日（No expiration），用完为止",
       "entry": "https://deepgram.com/pricing"
     },
@@ -875,7 +867,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费一年；活动总截止日官方未写",
       "entry": "https://kiro.dev/students/"
     },
@@ -888,21 +880,21 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日；价格与限额以定价页为准",
       "entry": "https://www.tinyfish.ai/"
     },
     {
       "id": "fal-flux-3-max-free-weekend",
-      "name": "fal Seedance 2.5：新账号免费领 5 条视频（登录 2 条 + 绑卡核验 3 条）",
+      "name": "fal Seedance 2.5：订阅后最多赠 250 条免费视频",
       "platform": "fal.ai",
       "listName": "fal.ai",
-      "listText": "注册后 7 天内的新账号在 fal web 登录得 2 条免费视频，登录后 7 天内绑定支付方式完成核验再得 3 条，共 5 条、每条 10 秒 480p、不补发；免费额度只覆盖 playground、fal sandbox 与 fal Agent，API 与 Workflows 照常计费；同族另有 FLUX 3 Max 视频生成 40% off 费率：720p $0.102/秒、至 12-07 结束",
+      "listText": "订阅后最多赠 250 条免费视频（官方页原文「Up to 250 free videos when you subscribe」）；原「新账号 2 条 + 绑卡核验 3 条」的口径官方页已不再写；同族另有 FLUX 3 Max 视频生成 40% off 费率：720p $0.102/秒、至 12-07 结束",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-12-01（官方 X 帖原文「Free Seedance 2.5 generations are extended through December 1」；原「免费周末」窗口 2026-11-21 09:00 PST 至 2026-11-24 23:59 PST 已顺延）",
+      "verifiedAt": "2026-12-04",
+      "expires": "2026-12-07（官方原文「FLUX 3 Max is 40% off until December 7」「this rate ends December 7」）；此前 50% 折扣已于 2026-11-21 结束",
       "entry": "https://fal.ai/flux-3-max"
     },
     {
@@ -914,48 +906,22 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未给活动截止日；积分发放后 7 天内有效",
       "entry": "https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration"
     },
     {
       "id": "flint-40b-free-openrouter-opencode",
-      "name": "Recursive Flint 40B：OpenRouter 与 OpenCode 限时免费",
+      "name": "Recursive Flint 1.1（原 Flint 40B）：OpenRouter 限时免费",
       "platform": "OpenRouter / OpenCode",
       "listName": "OpenRouter / OpenCode",
-      "listText": "Flint 40B 在 OpenRouter（recursive/flint-v1.0:free）与 OpenCode Console 限时免费，262K 上下文，免费档 20 次/分、50 次/天",
+      "listText": "Flint 1.1 在 OpenRouter（recursive/flint-v1.1:free）免费，262K 上下文；原 v1.0 自 12-02 起无 provider 提供",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "两边官方都只写限时，未公布截止日（OpenRouter 帖写 Free to use at launch，OpenCode 写 free on OpenCode for a limited time）",
-      "entry": "https://openrouter.ai/recursive/flint-v1.0:free"
-    },
-    {
-      "id": "runway-kling4-25off",
-      "name": "Runway：Kling 4.0 生成 25% 折扣（至 11-30）",
-      "platform": "Runway",
-      "listName": "Runway",
-      "listText": "Runway 全用户 Kling 4.0 生成 25% 折扣至 11-30，仅 App 内生成，API 与开发者平台不适用",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "折扣期 2026-10-21 11:00 ET 至 2026-11-30 23:59 ET；三天不限量档到 2026-10-24 11:00 ET",
-      "entry": "https://runway.com/kling-4-terms"
-    },
-    {
-      "id": "fireworks-muse-glimmer-sft-free",
-      "name": "Fireworks：Muse Glimmer 30B 的 SFT 训练免费至 11-30",
-      "platform": "Fireworks AI",
-      "listName": "Fireworks AI",
-      "listText": "Fireworks 免费练 Muse Glimmer 30B 的 SFT / DPO / RL 至 11-30，无需信用卡，推理另计费",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-11-30（官方原文 through November 30，未给时区）",
-      "entry": "https://fireworks.ai/blog/train-muse-glimmer-for-free"
+      "entry": "https://openrouter.ai/recursive/flint-v1.1:free"
     },
     {
       "id": "xfyun-spark-x26-4b-free",
@@ -966,8 +932,8 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "限时免费至北京时间 2026-12-31 10:00:00（官方模型清单接口 indexMarkerText「限时优惠截止：北京时间2026-12-31 10:00:00」）",
+      "verifiedAt": "2026-12-04",
+      "expires": "限时免费至北京时间 2026-12-31 10:00:00（官方模型广场接口 indexMarkerText「限时优惠截止：北京时间2026-12-31 10:00:00」，时间戳 1798682441458）",
       "entry": "https://maas.xfyun.cn/modelSquare"
     },
     {
@@ -979,7 +945,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "2026-12-31 23:59（北京时间）",
       "entry": "https://www.qiniu.com/ai/free-models/conatus-2026"
     },
@@ -992,7 +958,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "2026-12-31（官方计费页「即日起至2026年12月31日 00:00」；签到至 2026-12-31 23:59:59；积分按 30 / 90 天或当日有效）",
       "entry": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"
     },
@@ -1005,7 +971,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费期 6 个月，名额 1 万；官方未公布申请截止日",
       "entry": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon"
     },
@@ -1018,7 +984,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方写明永久免费（perpetually free），未标注截止日",
       "entry": "https://www.databricks.com/learn/free-edition"
     },
@@ -1031,7 +997,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未给申请截止日；两种许可均为免费 1 年；原「Select Partner credits 自激活起 6 个月有效」随 credits 福利一并下线。",
       "entry": "https://base44.com/solutions/startups"
     },
@@ -1044,7 +1010,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "2026-12-05 截止（页面横幅「Super Sale Week Claude Skills — 20% OFF · ends 12/5/2026」）",
       "entry": "https://powerdrill.ai/pricing"
     },
@@ -1057,7 +1023,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期有效（官方 Free Plan 长期开放，以官方定价页为准）",
       "entry": "https://www.codegpt.co/pricing"
     },
@@ -1070,7 +1036,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "首页标注「5 人团队永久免费」，定价页未写截止日期",
       "entry": "https://shimo.net/pricing"
     },
@@ -1083,7 +1049,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日；权益可能调整或取消；按月发放，当期有效，不用完不结转",
       "entry": "https://chatgpt.com/settings/billing"
     },
@@ -1096,7 +1062,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方原文「free through June 2028」，即免费至 2028 年 6 月，未写更细的截止时刻；免费期结束后可能推出或调整价格，如调价会按条款提前通知",
       "entry": "https://chatgpt.com/k12-verification"
     },
@@ -1109,22 +1075,9 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写固定截止日，原文为「expires after 1 year from the date claimed」，即自领取日起一年有效；到期后按 ChatGPT Plus 标准月费自动续订，除非取消",
       "entry": "https://chatgpt.com/veterans-claim"
-    },
-    {
-      "id": "google-ai-plus-arab-students",
-      "name": "Google AI Plus 学生免费一年（18 岁以上在校大学生，按地区开放）",
-      "platform": "Google",
-      "listName": "Google",
-      "listText": "阿拉伯地区 18 岁以上在校大学生可免费用 Google AI Plus 一整年（12-31 前上传学生证注册）",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-12-31 前兑换；免费期一年，资格每年重新验证（官方页未写更细的截止时刻）",
-      "entry": "https://gemini.google/students/"
     },
     {
       "id": "trae-cn-new-user-credits",
@@ -1135,7 +1088,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日；2,000 注册积分为一次性发放，每月首次登录的 500 积分按月自动到账，免费 Free 档每月 500 积分持续有效。",
       "entry": "https://www.trae.cn/sem/"
     },
@@ -1148,7 +1101,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日；免费额度为注册绑定手机号后一次性发放，邀请奖励按邀请人数累加。",
       "entry": "https://shuyanai.com/pricing"
     },
@@ -1161,7 +1114,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日；免费额度按月发放 50 credits。",
       "entry": "https://www.browse.ai/pricing"
     },
@@ -1174,7 +1127,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日；免费额度按月 1,000 次请求。",
       "entry": "https://appaigateway.com/"
     },
@@ -1187,7 +1140,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写活动整体截止日；免费量包有效期 14 天，从领取并激活起计时，过期或耗尽后不会自动切换到其他模型",
       "entry": "https://www.ctyun.cn/"
     },
@@ -1196,12 +1149,12 @@
       "name": "LibTV 首页限时活动：MAGI-2 首发价与年卡优惠",
       "platform": "LibTV",
       "listName": "LibTV",
-      "listText": "LibTV 首页：MAGI-2 首发低至 12 积分/秒、年卡每秒最低 5 分钱、月卡 0.24 元、年卡最高立减 1300 元并赠 15 个月 + 超 20 万积分；SD 2.5 单秒最低 ¥0.16",
+      "listText": "LibTV 首页：SD2.5 Flash 限时低价，年卡每秒最低 5 分钱、月卡 0.25 元、单秒最低 ¥0.16，年卡最高立减 1300 元并赠 15 个月 + 超 20 万积分",
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "官方未写具体截止日，首页挂倒计时；2026-11-29 08:15 首页倒计时显示 0 天 15 时 49 分（当日结束即止），以官方页倒计时为准",
+      "verifiedAt": "2026-12-04",
+      "expires": "2026-12-07 23:59:59（页面倒计时 endTime 字段 2026-12-07T23:59:59+08:00）",
       "entry": "https://libtv.cgref.cn/aibot"
     },
     {
@@ -1213,7 +1166,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日；免费访问长期开放但受公平使用配额限制，官方保留调整空间。",
       "entry": "https://platform.agnes-ai.cn"
     },
@@ -1226,7 +1179,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日期，免费账号每月发放 2,000 API credits",
       "entry": "https://webscraping.ai/pricing"
     },
@@ -1239,7 +1192,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日期，公开仓库免费评审长期有效",
       "entry": "https://www.coderabbit.ai/pricing"
     },
@@ -1252,22 +1205,9 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页标注 Free 档「$0 Forever」长期有效，未写截止日期；250 TCUs 为一次性发放",
       "entry": "https://tomosu.ai/pricing"
-    },
-    {
-      "id": "gemini-4-argon-launch-price",
-      "name": "Gemini 4 Argon 首发五折：输入 $2、输出 $10 每百万 token（至 11-30）",
-      "platform": "Google Gemini API",
-      "listName": "Google Gemini API",
-      "listText": "Gemini 4 Argon 首发五折：输入 $2、输出 $10 每百万 token，优惠到 11-30",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "优惠价截至 2026-11-30，2026-12-01 起恢复为输入 $4.00、输出 $20.00 每百万 token",
-      "entry": "https://ai.google.dev/gemini-api/docs/pricing"
     },
     {
       "id": "localhero-30d-free-trial",
@@ -1278,7 +1218,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "试用期 30 天，官方页未写活动截止日期",
       "entry": "https://localhero.ai"
     },
@@ -1291,7 +1231,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定价页标「¥ 0 /永久」，未写截止日期",
       "entry": "https://xiaohuanxiong.com/pricing"
     },
@@ -1304,7 +1244,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页只写「限时 30 天免费体验」「领取成功之日起 30 天内有效」，未写活动截止日",
       "entry": "https://code.mthreads.com/"
     },
@@ -1317,7 +1257,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定价页未写截止日期，也未写 $1 额度的有效期",
       "entry": "https://lumenfall.ai/pricing"
     },
@@ -1330,7 +1270,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "一次性免费额度，官方定价页未写截止日期",
       "entry": "https://reportgpt.app"
     },
@@ -1343,7 +1283,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定价页标「$0 forever」，未写截止日期",
       "entry": "https://snill.ai"
     },
@@ -1356,7 +1296,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方 2026-10-26 帖：每天 11:00 UTC 起在应用内领取、15:00–01:00 UTC 使用，未写结束日；11-27 周末加场使用窗口已于 2026-11-30 01:00 UTC 结束",
       "entry": "https://x.com/zcode_ai"
     },
@@ -1369,7 +1309,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方定价页未写起止日期，口径为每月 200 次（every month）",
       "entry": "https://morphllm.com/pricing"
     },
@@ -1382,7 +1322,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方标「公测期」「限时放量」，未写具体截止日期",
       "entry": "https://www.sensenova.cn/token-plan"
     },
@@ -1391,11 +1331,11 @@
       "name": "华为云码道 个人版每日签到领积分（50/100/150）",
       "platform": "华为云码道（CodeArts）",
       "listName": "华为云码道（CodeArts）",
-      "listText": "华为云码道积分计费个人版的官方现行额度：体验版 0 元/月含每月 500 积分与每日签到（100/150/200，按套餐，至 2026-12-31）；新用户注册 4,000 积分、学生认证 4,000 积分（均至 12-31）、Token 套餐升级积分套餐再得 10,000 积分。客户端支持自定义模型。",
+      "listText": "华为云码道积分计费个人版：个人版套餐完成每日签到即得积分，个人体验版 / 个人轻享版 50 积分、个人畅享版 / 个人优享版 100 积分、个人尊享版 150 积分，当日领取当日有效、逾期失效；活动结束时间 2026 年 12 月 31 日 23:59:59（UTC+8），仅限已升级到积分计费模式个人版套餐的用户在「限时福利」页每日领取。",
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "2026-12-31 23:59:59",
       "entry": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
     },
@@ -1408,21 +1348,21 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期有效（每日登录发放）",
       "entry": "https://docs.coze.cn/guides_20260119_coze_premium_upgraded"
     },
     {
       "id": "openrouter-heygen-voice-turbo-free",
-      "name": "OpenRouter：HeyGen Voice Turbo 限时免费（至 11-30）",
+      "name": "OpenRouter：HeyGen Voice Turbo 限时免费",
       "platform": "OpenRouter",
       "listName": "OpenRouter",
-      "listText": "HeyGen Voice Turbo 在 OpenRouter 免费用到 11 月 30 日：$0、不耗 credits，39 种语言，单次最多 5,000 字符",
+      "listText": "HeyGen Voice Turbo 在 OpenRouter 免费（$0、不耗 credits，39 种语言，单次最多 5,000 字符），11-30 截止日已过但仍免费",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-11-30（模型页横幅「Going away November 30, 2026」，官方帖写 until November 30）",
+      "verifiedAt": "2026-12-04",
+      "expires": "官方页未写截止日；原「Going away November 30, 2026」已不在页面，2026-12-03 仍标 Price Free",
       "entry": "https://openrouter.ai/heygen/heygen-voice-1-turbo:free"
     },
     {
@@ -1434,7 +1374,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页今日直接写「ChatGPT for Clinicians is free for verified clinicians in the United States.」，未再写「At launch」，也未写截止日",
       "entry": "https://chatgpt.com/cfc-plan"
     },
@@ -1447,22 +1387,9 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页只写「For a limited time only」，未给具体截止日期",
       "entry": "https://kiro.dev/startups"
-    },
-    {
-      "id": "workbuddy-hy4-free-trial",
-      "name": "WorkBuddy 上线 Hy4 Flash：免费试用，每日免费额度",
-      "platform": "WorkBuddy Hy4 Flash",
-      "listName": "WorkBuddy Hy4 Flash",
-      "listText": "在模型选择器里选 Hy4 Flash 就能免费试用，每天给一份免费额度，用完才按 credits 计费；腾讯官方发布稿写明 11 月 30 日前免费",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-11-30（腾讯官方发布稿原文「From now till November 30, users can access Hy4 flash for free on WorkBuddy」）；每日免费额度用完后按 credits 计费",
-      "entry": "https://x.com/WorkBuddy_AI"
     },
     {
       "id": "videogen-model-1-free-credits",
@@ -1473,7 +1400,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "2026-12-31（官方原文「We plan to distribute credits through the end of 2026.」，即 2026 年底前发完；申请自 2026-10-20 开放）",
       "entry": "https://videogen.io/model-1"
     },
@@ -1486,7 +1413,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "模型页未写截止日；页面标 Price「Free」，免费端点受限速约束",
       "entry": "https://openrouter.ai/parallel/decisions-fast:free"
     },
@@ -1499,7 +1426,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日（Free 档长期提供；50,000 credits 一次性发放、不按月续）",
       "entry": "https://www.workato.com/free"
     },
@@ -1512,7 +1439,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "账号开通后 6 个月（官方原文「The account closes on its own 6 months after you open it or when your credits run out, whichever comes first.」）",
       "entry": "https://aws.amazon.com/free/"
     },
@@ -1521,12 +1448,12 @@
       "name": "百度秒哒免费版：每日登录送 100 秒点（每月最多 700）",
       "platform": "百度秒哒",
       "listName": "百度秒哒",
-      "listText": "秒哒免费版每天登录送 100 秒点，每月最多领 7 天（上限 700 秒点），0 元可用",
+      "listText": "秒哒免费秒点：新用户注册 300、首次登录 App 300、每日登录 100，免费秒点 15 天有效",
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "官方页未写截止日；口径为每日登录赠 100 秒点、每月最多可领 7 天（每月上限 700 秒点）",
+      "verifiedAt": "2026-12-04",
+      "expires": "官方页未写截止日；免费秒点有效期 15 天，逾期失效；每日登录赠 100 秒点、每月最多可领 7 天（每月上限 700 秒点）",
       "entry": "https://www.miaoda.cn/"
     },
     {
@@ -1538,7 +1465,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费档 5,000 credits 为一次性发放、自领取起 90 天有效；官方未写活动截止日",
       "entry": "https://box.simular.ai/"
     },
@@ -1551,7 +1478,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日，按长期有效的免费会员权益处理",
       "entry": "https://developers.google.com/profile/help/benefits"
     },
@@ -1564,7 +1491,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日期，Basic 档按长期免费处理",
       "entry": "https://chat.gravex.app/en/pricing"
     },
@@ -1577,7 +1504,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费档未写截止日期，为新账号默认档位",
       "entry": "https://docs.novita.ai/guides/sandbox-pricing"
     },
@@ -1590,7 +1517,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方文档未写截止日期，按长期有效的额度处理",
       "entry": "https://platform.claude.com/docs/en/about-claude/pricing"
     },
@@ -1603,7 +1530,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "价目页未给该模型写截止日期（同页其他模型写了 through November 30, 2026 这类日期，它没有）",
       "entry": "https://ai.google.dev/gemini-api/docs/pricing"
     },
@@ -1616,7 +1543,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方写明滚动评审、没有固定申请截止日",
       "entry": "https://platform.inference.net/grants/"
     },
@@ -1629,7 +1556,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "模型页未写截止日（官方帖原写 for a week，2026-11-20 页面仍免费）",
       "entry": "https://x.com/AravSrinivas/status/2121020114321703210"
     },
@@ -1642,7 +1569,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期，按滚动申请处理",
       "entry": "https://devin.ai/startups"
     },
@@ -1655,7 +1582,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日",
       "entry": "https://poly.ai/pricing"
     },
@@ -1668,7 +1595,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方文档未写截止日期，属长期开放的免费通道",
       "entry": "https://docs.tavily.com/documentation/keyless"
     },
@@ -1681,7 +1608,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方写 free, forever，无截止日期",
       "entry": "https://localhero.ai/pricing"
     },
@@ -1694,7 +1621,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方活动页未写起止日期，长期接受申请",
       "entry": "https://www.ucloud-global.com/zh/promotion/cloud-credit-program"
     },
@@ -1707,7 +1634,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日（自 2022-06-30 23:00 BST 起开放）",
       "entry": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
     },
@@ -1720,7 +1647,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费档按日发放，官方未写截止日",
       "entry": "https://www.aionlabs.ai/pricing"
     },
@@ -1733,7 +1660,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费档长期有效，官方未写截止日",
       "entry": "https://rizamo.com/pricing"
     },
@@ -1746,22 +1673,9 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "每月 1 日重置，长期有效",
       "entry": "https://gonkabroker.com/free-llm-api"
-    },
-    {
-      "id": "kilo-cursor-exodus-enterprise-free",
-      "name": "Cursor 企业版客户免费拿 Kilo Enterprise（剩余合约期，最长 12 个月）",
-      "platform": "Kilo",
-      "listName": "Kilo",
-      "listText": "Cursor 企业版客户可申请 Kilo Enterprise 免费：席位 1:1、最长 12 个月，AI 用量另计（申请截止 11-30）",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-11-30（官方申请截止日；免费期覆盖原 Cursor 合约剩余期限，最长一年）",
-      "entry": "https://kilo.ai/cursor-exodus"
     },
     {
       "id": "gcp-300-free-credit-new-customers",
@@ -1772,7 +1686,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日（新客长期政策；各产品自带试用天数另算）",
       "entry": "https://cloud.google.com/free"
     },
@@ -1785,7 +1699,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日；每月 5 次配额按 UTC 自然月重置",
       "entry": "https://pkgscan.dev"
     },
@@ -1798,7 +1712,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日（免费档常设、按周发放）",
       "entry": "https://ideogram.ai/"
     },
@@ -1811,7 +1725,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "申请 2026-11-23 开放，5 万个名额先到先得，官方未写申请截止日",
       "entry": "https://chatgpt.com/academic-researchers/apply"
     },
@@ -1824,22 +1738,9 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方文章未写截止日，优惠为认证后连续 6 个月",
       "entry": "https://www.qianwen.com/"
-    },
-    {
-      "id": "hy4-flash-openrouter-50off",
-      "name": "OpenRouter：混元 Hy4 Flash 上线限时五折（至 11-30）",
-      "platform": "OpenRouter",
-      "listName": "OpenRouter",
-      "listText": "混元 Hy4 Flash 在 OpenRouter 限时五折至 11-30：输入 $0.035、输出 $0.14（每百万 tokens）",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-11-30（官方帖原文「50% off through Nov 30」）",
-      "entry": "https://openrouter.ai/tencent"
     },
     {
       "id": "phanthy-work",
@@ -1850,7 +1751,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "积分到账后 30 天有效；注册与签到福利官方未写整体截止日",
       "entry": "https://code.phanthy.com/work/activities"
     },
@@ -1863,35 +1764,22 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "3 个月 Pro 自注册起算；活动截止日官方未公布",
       "entry": "https://todayai.cn/"
     },
     {
       "id": "gemini-tasks-free-six-countries",
-      "name": "Google Gemini 应用 Tasks 任务功能在六国免费开放",
+      "name": "Google Gemini 应用 Tasks 任务功能免费开放（欧洲经济区、瑞士、英国、尼日利亚除外）",
       "platform": "Google",
       "listName": "Google",
       "listText": "Google Gemini Tasks 在美、日、韩、加、澳、印六国免费开放：把开关从 Chat 切到 Task 即可派多步骤任务（Gemini 4 Hydrogen 驱动，美国另有代打电话代付款）",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "官方公告未写截止日，按常态免费开放",
+      "verifiedAt": "2026-12-04",
+      "expires": "官方未写截止日，按常态免费开放",
       "entry": "https://gemini.google.com/"
-    },
-    {
-      "id": "krea-black-friday-sale",
-      "name": "Krea Cyber Monday 生成式 AI 模型价格优惠（Seedance 2.5 最高省 75%）",
-      "platform": "Krea",
-      "listName": "Krea",
-      "listText": "Krea Cyber Monday 模型价：Seedance 2.5 最高省 75%，各档位折扣不同，页面倒计时约 3 天",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "官方页未写固定截止日；倒计时显示 03 天 07 小时（昨次核验约 01 天 07 小时，疑似滚动重置），以页面实际显示为准",
-      "entry": "https://www.krea.ai/pricing"
     },
     {
       "id": "openai-background-mode-discount",
@@ -1902,7 +1790,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日期，为现行计价档位",
       "entry": "https://developers.openai.com/api/docs/guides/background"
     },
@@ -1915,7 +1803,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "权益自申请起 12 个月，到期自动降回 Free；申请总截止日官方未写",
       "entry": "https://zed.dev/education"
     },
@@ -1928,7 +1816,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日（长期政策）；每月 10 元券仅当月有效、月末清零不结转",
       "entry": "https://chat.ant-ling.com/chat"
     },
@@ -1941,7 +1829,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期，按定价页常设价格执行",
       "entry": "https://www.together.ai/pricing"
     },
@@ -1954,7 +1842,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "2026-12-31（活动期至 12-31；额度确认后 30 天内有效，两者任一先到即失效）",
       "entry": "https://ecloud.10086.cn/op-help-center/doc/article/92837"
     },
@@ -1967,7 +1855,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日期（长期免费档）",
       "entry": "https://huntr.co/product/ai-resume-builder/"
     },
@@ -1980,7 +1868,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日期（长期免费档）",
       "entry": "https://anki-decks.com"
     },
@@ -1993,7 +1881,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写统一截止日；每个账号试用期为 7 天",
       "entry": "https://www.aiforgoogleslides.com/"
     },
@@ -2019,7 +1907,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期（常设免费档）",
       "entry": "https://otter.ai/pricing"
     },
@@ -2032,7 +1920,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期（常设免费档）",
       "entry": "https://www.mathgptpro.com/pricing"
     },
@@ -2041,11 +1929,11 @@
       "name": "Evalship 免费档：每月 5,000 条评测事件",
       "platform": "Evalship",
       "listName": "Evalship",
-      "listText": "Evalship 免费档：2 用户、1 私有仓库、每月 5,000 条 AI 评测事件",
+      "listText": "Evalship 免费档：2 用户、1 私有仓库、每月 250,000 条 AI 评测事件",
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期（常设免费档）",
       "entry": "https://evalship.com/pricing"
     },
@@ -2058,7 +1946,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "试用期 7 天（常设政策，无固定截止日）",
       "entry": "https://sitegpt.ai/pricing"
     },
@@ -2071,7 +1959,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "试用期 7 天（常设政策，无固定截止日）",
       "entry": "https://gpthelp.ai/pricing"
     },
@@ -2084,7 +1972,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "一个自然月（自 GitHub App 安装日起算，常设政策，无固定截止日）",
       "entry": "https://proofline.sh/pricing"
     },
@@ -2097,7 +1985,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期（常设免费档）；页面标「限免」的放宽项未写截止日",
       "entry": "http://www.codebuddy.cn/docs/ide/Account/pricing"
     },
@@ -2110,7 +1998,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期（常设免费档）",
       "entry": "https://playgroundai.com/pricing"
     },
@@ -2123,7 +2011,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期（常设免费档）",
       "entry": "https://agenta.ai/pricing"
     },
@@ -2136,7 +2024,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日期（常设免费档）",
       "entry": "https://www.llamaindex.ai/pricing"
     },
@@ -2149,7 +2037,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-04",
       "expires": "Black Friday 2026 模型优惠为会员专享、截至 2026-12-07（页面原文「Member-only through Dec 7」）；套餐与 Credit 优惠以页面倒计时为准（PST）",
       "entry": "https://pixverse.ai/"
     },
@@ -2162,7 +2050,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费档按天发放，官方未写截止日期",
       "entry": "https://aisongmaker.io/pricing"
     },
@@ -2175,7 +2063,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费档按天发放，官方未写截止日期",
       "entry": "https://ekhos.ai/pricing"
     },
@@ -2188,7 +2076,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "试用期 7 天（常设政策，无固定截止日）",
       "entry": "https://www.jasper.ai/pricing"
     },
@@ -2201,7 +2089,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "免费档按月发放、官方未写截止日；Pro 试用 7 天",
       "entry": "https://rephrase.ai/pricing"
     },
@@ -2214,7 +2102,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未给申请截止日，按滚动审核、名额有限；credits 自发放最长可用 12 个月（官方原文 Credits are available for up to 12 months.）",
       "entry": "https://zoom.ai/ai-launchpad"
     },
@@ -2227,7 +2115,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未给截止日；额度按订阅每月发放，每笔自发放起 12 个月有效、不用完可累积",
       "entry": "https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio"
     },
@@ -2240,7 +2128,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "长期有效（官方未给截止日）；每日 250 Theos 自上次发放起 24 小时刷新，未使用不结转",
       "entry": "https://deepai.org/chat/ai-code"
     },
@@ -2266,7 +2154,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写截止日，为常设免费试用",
       "entry": "https://aiphotoforge.com/"
     },
@@ -2279,7 +2167,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-03",
       "expires": "2026-12-04 23:59:59（北京时间，官方帖原文「Offer runs Nov 25–Dec 4 at 11:59:59 PM Beijing time」）",
       "entry": "https://x.com/WorkBuddy_AI"
     },
@@ -2292,7 +2180,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方发布稿与平台文档均未写免费截止日，文档口径为「This service is currently available free of charge」",
       "entry": "https://docs.exaone.ai"
     },
@@ -2305,22 +2193,9 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "2026-12-31（官方帖原文「26 Nov–31 Dec 2026 | Limited quantities, first-come, first-served.」）",
       "entry": "https://x.com/WorkBuddy_AI/status/2126262391055032448"
-    },
-    {
-      "id": "gemini-4-carbon-launch-price",
-      "name": "Gemini 4 Carbon 首发价：输入 $2 / 输出 $10 每百万 token（12-01 起翻倍）",
-      "platform": "Google Gemini API",
-      "listName": "Google Gemini API",
-      "listText": "Gemini 4 Carbon 首发价：输入 $2、输出 $10 每百万 token，12-01 起翻倍至 $4/$20，Free 层不可用",
-      "region": "global",
-      "status": "active",
-      "valueTier": "",
-      "verifiedAt": "2026-11-30",
-      "expires": "2026-11-30（原文「$2.00 through November 30, 2026」）；2026-12-01 起输入 $4.00、输出 $20.00 每百万 token",
-      "entry": "https://ai.google.dev/gemini-api/docs/pricing"
     },
     {
       "id": "openai-lenovo-chatgpt-business-credit",
@@ -2331,7 +2206,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方帮助中心未写活动截止日；促销额度在计入工作空间 60 天后到期（原文「促销额度会在计入工作空间 60 天后到期」）",
       "entry": "https://help.openai.com/zh-hans-cn/articles/20001705-getting-chatgpt-business-credits-on-an-eligible-lenovo-pc"
     },
@@ -2344,7 +2219,7 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方页未写截止日（表述为 current campaign reward），按长期活动口径记录",
       "entry": "https://phrasence.com/shares"
     },
@@ -2357,7 +2232,7 @@
       "region": "cn",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写活动截止日；首购优惠仅 1 次，试用 7 天后自动续费",
       "entry": "https://app.klingai.com/cn/membership/membership-plan"
     },
@@ -2370,13 +2245,78 @@
       "region": "global",
       "status": "active",
       "valueTier": "",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-04",
       "expires": "官方未写额度有效期；Cloud Sandboxes 按量计费，暂停中的沙箱不产生费用",
       "entry": "https://www.docker.com/pricing/"
+    },
+    {
+      "id": "workbuddy-deepseek-v41-flash-holiday-free",
+      "name": "WorkBuddy 节日加赠：DeepSeek V4.1 Flash 免费两周（12-01 至 12-14）",
+      "platform": "WorkBuddy",
+      "listName": "WorkBuddy",
+      "listText": "WorkBuddy 节日加赠：DeepSeek V4.1 Flash 12-01 至 12-14 免费两周",
+      "region": "global",
+      "status": "active",
+      "valueTier": "",
+      "verifiedAt": "2026-12-04",
+      "expires": "2026-12-14（官方帖原文「from Dec 1 to Dec 14」）",
+      "entry": "https://x.com/WorkBuddy_AI"
+    },
+    {
+      "id": "pika-fish-audio-s3-pro-free",
+      "name": "Pika 内 Fish Audio S3 Pro 语音合成模型免费至 12-31",
+      "platform": "Pika",
+      "listName": "Pika",
+      "listText": "Pika 内 Fish Audio S3 Pro 语音合成模型免费至 12-31（90+ 语言），需 Pika 账号",
+      "region": "global",
+      "status": "active",
+      "valueTier": "",
+      "verifiedAt": "2026-12-04",
+      "expires": "2026-12-31（官方帖原文「free on Pika until Dec 31」）",
+      "entry": "https://pika.art/"
+    },
+    {
+      "id": "modelscope-free-magicpoints",
+      "name": "魔搭 ModelScope 注册送 200 魔粒值，绑定阿里云账号每日再领 50",
+      "platform": "魔搭 ModelScope",
+      "listName": "魔搭 ModelScope",
+      "listText": "魔搭 ModelScope：注册送 200 魔粒值，绑阿里云账号每日再领 50 魔粒",
+      "region": "cn",
+      "status": "active",
+      "valueTier": "",
+      "verifiedAt": "2026-12-04",
+      "expires": "官方页未写截止日（注册即送的常年权益）",
+      "entry": "https://www.modelscope.cn/"
+    },
+    {
+      "id": "qingjiao-new-user-60-credit",
+      "name": "青椒云 新用户注册送 60 元福利包，享免费试用、首充低至 6 折",
+      "platform": "青椒云",
+      "listName": "青椒云",
+      "listText": "青椒云：注册送 60 元新人券，享免费试用、首充低至 6 折（云桌面/GPU 云电脑）",
+      "region": "cn",
+      "status": "active",
+      "valueTier": "",
+      "verifiedAt": "2026-12-04",
+      "expires": "官方页未写截止日（常年新人礼）",
+      "entry": "https://www.qingjiaocloud.com/pricing"
+    },
+    {
+      "id": "immersive-translate-free-tier",
+      "name": "沉浸式翻译 免费档：双语网页/PDF/视频字幕翻译免费用，注册后单日额度更高",
+      "platform": "沉浸式翻译",
+      "listName": "沉浸式翻译",
+      "listText": "沉浸式翻译：双语网页/PDF/字幕翻译免费档，注册后单日额度更高",
+      "region": "global",
+      "status": "active",
+      "valueTier": "",
+      "verifiedAt": "2026-12-04",
+      "expires": "官方页未写截止日（长期免费档）",
+      "entry": "https://immersivetranslate.com/pricing/"
     }
   ],
-  "source": "https://saibodan.com/data/daily-2026-11-30.json",
+  "source": "https://saibodan.com/data/daily-2026-12-04.json",
   "homepage": "https://saibodan.com",
-  "generatedAt": "2026-11-30T09:47:01.538Z",
+  "generatedAt": "2026-12-04T01:57:18.730Z",
   "license": "CC BY 4.0"
 }

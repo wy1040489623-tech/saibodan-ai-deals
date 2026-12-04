@@ -2,23 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-11-30** · 可用福利 **180** 条
+**今日：2026-12-04** · 可用福利 **176** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-11-30.json](data/2026-11-30.json)
+- 今日数据：[data/2026-12-04.json](data/2026-12-04.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| 快手可灵 | 可灵 AI 黄金会员新客 3 折试用：7 天 ¥5.99，试用后首月 ¥46 | 7 天 ¥5.99 试用（送 200 灵感值）；试用后首月 ¥46、后续 ¥58/月，每月 660 灵感值，含 1080p/4K 视频生成、作品去品牌水印、生成内容可商用 | 官方未写活动截止日；首购优惠仅 1 次，试用 7 天后自动续费 |
-| Docker | Docker Cloud Sandboxes：$250 算力领取额度（按 $0.07/小时计费） | $250 云沙箱算力额度（按 $0.07/小时约合 3,571 沙箱小时）；本地 Sandboxes $0 免费，含每个沙箱独立 Docker Engine、自带模型 Key | 官方未写额度有效期；Cloud Sandboxes 按量计费，暂停中的沙箱不产生费用 |
+| MiniMax | MiniMax M Plan 个人订阅（原 Token Plan） | 个人多模态订阅：文本 M4 与 M3.1 Flash 四档可用，H3 Image 图像四档可用，H3 视频仅 Explore、Build、Scale 可用；额度 Explore 为 Go 的 3 倍、Build 12 倍、Scale 33 倍 | Token Plan 已停止售卖；M Plan 官方未写截止日 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（180 条可用）。
+见 [DEALS.md](DEALS.md)（176 条可用）。
 
 ## 怎么用
 
