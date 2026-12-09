@@ -2,22 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-08** · 可用福利 **182** 条
+**今日：2026-12-09** · 可用福利 **180** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-08.json](data/2026-12-08.json)
+- 今日数据：[data/2026-12-09.json](data/2026-12-09.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| Pika | Pika 上线 HappyWan：12-20 前每天最多 10 次免费生成（45 秒 · 70 参考） | HappyWan 视频生成免费额度至 2026-12-20：官方横幅口径每天最多 10 次，定价页 Free 档 1 次、Starter/Creator 5 次、Fancy 每天 10 次；单条 45 秒、最多 70 个参考 | 2026-12-20（官方首页原文「through 12.20」，定价页各档均标「until Dec 20」） |
+| LG AI Research | LG AI Research：K-EXAONE API 免费开放（托管 API，申请 Key 即用） | K-EXAONE（原 K-EXAONE 2.5，750B）托管 API 免费调用，按每日速率限制 | 官方发布稿与平台文档均未写免费截止日，文档口径为「This service is currently available free of charge」 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（182 条可用）。
+见 [DEALS.md](DEALS.md)（180 条可用）。
 
 ## 怎么用
 
