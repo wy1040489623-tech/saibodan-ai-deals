@@ -2,22 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-12** · 可用福利 **190** 条
+**今日：2026-12-13** · 可用福利 **191** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-12.json](data/2026-12-12.json)
+- 今日数据：[data/2026-12-13.json](data/2026-12-13.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| GitHub | GitHub Copilot Fusion 模型费 7 折（付费套餐，至 12-31） | 使用 Copilot Fusion 时模型费用省 30%（7 折），Fusion 不另收费 | 2026-12-31（官方原文 Through December 31, 2026） |
+| fal.ai | fal Seedance 2.5：付费订阅最多赠 1250 条视频 | 订阅后最多 1250 条免费 Seedance 2.5 视频 | 官方页未写截止日；本次为订阅赠送最多 1250 条免费视频的口径 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（190 条可用）。
+见 [DEALS.md](DEALS.md)（191 条可用）。
 
 ## 怎么用
 
