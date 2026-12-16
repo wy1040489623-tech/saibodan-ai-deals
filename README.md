@@ -2,22 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-14** · 可用福利 **190** 条
+**今日：2026-12-16** · 可用福利 **194** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-14.json](data/2026-12-14.json)
+- 今日数据：[data/2026-12-16.json](data/2026-12-16.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| AMD | AMD AI 开发者计划：免费加入送 100 美元 AMD Developer Cloud 额度 | 100 美元 AMD Developer Cloud 免费额度 + 1 个月 DeepLearning.AI 会员 + 每月硬件抽奖 | 激活后 30 天内有效（官方 Cloud Credits 条款：$100 约合 50 小时算力，「all credits shall expire thirty (30) days from successful account creation or login」；另有 Token Lab 5 点、30 天有效） |
+| Google | Google Gemini Live 升级为可后台执行任务的智能体（Android/iOS 全球免费） | Gemini Live 免费升级为可执行任务的后台智能体：并行委派多任务、摄像头/屏幕共享联动 Gmail/Calendar/Drive/Docs/Sheets、挂断后继续执行并通知 | 官方未写截止日；2026-12-14 起在 Android 与 iOS 全球推送，免费提供 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（190 条可用）。
+见 [DEALS.md](DEALS.md)（194 条可用）。
 
 ## 怎么用
 
