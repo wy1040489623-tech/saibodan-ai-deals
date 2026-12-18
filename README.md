@@ -2,18 +2,18 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-17** · 可用福利 **194** 条
+**今日：2026-12-18** · 可用福利 **194** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-17.json](data/2026-12-17.json)
+- 今日数据：[data/2026-12-18.json](data/2026-12-18.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| 超算互联网 SCNet MaaS | 超算互联网 SCNet：新用户免费 1000 万 Tokens 及 0.1 元首单模型包 | 免费1000万Tokens（模型 GLM-5.3-Flash，1024K 上下文，30 天有效）；新客首单 6 款 0.10 元量包：DeepSeek-V4.1-Flash-1017 1亿 Tokens、DeepSeek-V4.1-Flash-261214 1亿 Tokens、GLM-5.4 1000万 Tokens、MiniMax-M4 1000万 Tokens、GLM-5.3-Flash 5000万 Tokens、DeepSeek-V4.1-Flash 2000万 Tokens | 2026-12-31 23:59（今日页面原文「2026年8月13日 00:00 – 2026年12月31日 23:59」）；免费 1000 万 Token 到账后 30 天有效；新客首单 0.1 元商品每日 10:00 开放、商品生效后 30 天有效 |
+| Command Code | Command Code GOAT 套餐（$10/月含 $100 额度） | GOAT 10 美元/月 + 处理费含最高 100 美元额度、约 256K 次请求、带 API 访问（按模型额度：DeepSeek V4.1 Flash $100、GLM-5.3 Flash $100、Ling 3.1 Flash $100、Tencent Hy3 $70，另列 40 个模型）；Go 1 美元/月 + 处理费含最高 10 美元额度（约 15 美元等效）、约 26K 次请求、$10 DeepSeek V4.1 Flash 与 $10 GLM-5.3 & GLM-5.3 Flash、共 24 个模型，API access only via Moat、不含云主机访问；Glyph Cluster、Crux Alpha、Flint 1.1、Beam 1.0 Contributor 各档免费（Crux Alpha 至 2026-12-22 00:00 UTC；SubQ Savant 1.4 已到期移除）；另有 Pro 20 美元/月（最高 110 美元额度）、Max 10× 100 美元/月（150 美元额度）、Max 20× 200 美元/月（300 美元额度）、MOAT 10 美元/月或 60 美元/年档 | 官方定价页未写套餐促销截止日；Crux Alpha 免费至 2026-12-22 00:00 UTC；Glyph Cluster 免费仅限 stealth preview 存续期间，Flint 1.1、Beam 1.0 Contributor 免费仅限 free tier 存续期间（SubQ Savant 1.4 免费期已于 12-17 00:00 PST 到期并从页面移除，Muse Ember 1.1 亦不在页面） |
 
 ## 全部福利
 
