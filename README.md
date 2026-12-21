@@ -2,23 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-20** · 可用福利 **197** 条
+**今日：2026-12-21** · 可用福利 **202** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-20.json](data/2026-12-20.json)
+- 今日数据：[data/2026-12-21.json](data/2026-12-21.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| OpenRouter | OpenRouter 免费模型与免费档限速 | 零成本调用当天现查的 14 个 :free 变体（零价条目共 18 个；新增 prime-intellect/intellect-4:free） | 免费模型名单动态变化 |
-| 商汤小浣熊 | 商汤小浣熊 新人任务：受邀注册最高领 12,000 积分（注册＋双端登录＋活跃） | 新用户最高 12,000 积分（新人注册礼包 3,000 + 桌面端首次登录 3,000 + 移动端首次登录 3,000 + 7 日内活跃 3 天 1,000 + 30 日内首次付费 2,000；不付费最高 10,000 积分） | 官方未公布新人任务截止日期；通过邀请获得的奖励积分自到账起 1 年内有效（7 日内活跃 3 天、30 日内首次付费均自注册当日起算） |
+| Google | Google Gemini Live 1 上线 Gemini 应用移动端（免费档含 Gemini Live）与 Gemini Live Duplex 1 全双工模型 | Gemini Live 1 新模型上线 Gemini 应用移动端的 Gemini Live（Gemini 应用免费档含 Gemini Live）；Gemini Live Duplex 1 全双工模型在 Google AI Studio 与 Live Interactions API 开放 | 官方未公布截止日期；2026-12-16 起 Gemini Live 1 在 Gemini 应用移动端分批推送 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（197 条可用）。
+见 [DEALS.md](DEALS.md)（202 条可用）。
 
 ## 怎么用
 
