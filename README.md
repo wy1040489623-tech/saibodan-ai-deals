@@ -2,23 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-23** · 可用福利 **202** 条
+**今日：2026-12-24** · 可用福利 **203** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-23.json](data/2026-12-23.json)
+- 今日数据：[data/2026-12-24.json](data/2026-12-24.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| Google | Google Vids：任意 Google 账号每月免费生成 25 条 AI 视频（Gemini Omni 1.2 Flash，至 2027-01-31） | Google 账号每月可免费生成 25 条 AI 视频（由 4 条提高 6 倍，Gemini Omni 1.2 Flash，支持更长片段、精确编辑与 1080p 上采样） | 2027-01-31 |
-| DeepAI | DeepAI Code：免费桌面端 AI 编程助手（14 款模型不限量 + 每日 250 Theos） | 14 款模型不计费免费使用 + 免费账号每日最高 250 Theos 用于其余 22 款前沿模型（Claude Fable 5.2 约 20 Theos/次、Claude Opus 5.6 约 15、Claude Sonnet 5.6 约 10、GPT-6.3 Astra 约 40 Theos/次） | 长期有效（官方未给截止日）；每日 250 Theos 自上次发放起 24 小时刷新，未使用不结转 |
+| ElevenLabs | ElevenLabs Creator 首月 5 折（$11/月） | Starter 首月 1 美元、次月起 $6/月；Starter 档 3 万 credits/月；Free 档 1 万 credits/月长期免费；Creator 首月 $11、次月起 $22/月；年付 $220（等效 $18.33/月，2 months free）；121k credits/月，含专业声音克隆与商用许可 | 首月 $11 促销官方页未写截止时间；黑五首年 $99 活动已于 2026-12-01 结束、页面不再显示；次月起恢复 $22/月，次年起恢复 $220/年 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（202 条可用）。
+见 [DEALS.md](DEALS.md)（203 条可用）。
 
 ## 怎么用
 
