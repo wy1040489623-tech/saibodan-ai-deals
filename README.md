@@ -2,22 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-24** · 可用福利 **203** 条
+**今日：2026-12-25** · 可用福利 **200** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-24.json](data/2026-12-24.json)
+- 今日数据：[data/2026-12-25.json](data/2026-12-25.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| ElevenLabs | ElevenLabs Creator 首月 5 折（$11/月） | Starter 首月 1 美元、次月起 $6/月；Starter 档 3 万 credits/月；Free 档 1 万 credits/月长期免费；Creator 首月 $11、次月起 $22/月；年付 $220（等效 $18.33/月，2 months free）；121k credits/月，含专业声音克隆与商用许可 | 首月 $11 促销官方页未写截止时间；黑五首年 $99 活动已于 2026-12-01 结束、页面不再显示；次月起恢复 $22/月，次年起恢复 $220/年 |
+| 腾讯混元大模型 | 腾讯混元大模型 腾讯云 TokenHub 新用户免费 100 万 tokens（语言模型与多模态理解模型，1 年有效） | 语言模型与多模态理解模型各 100 万 Tokens 免费体验额度，有效期 1 年；生视频 YT-Video-HumanActor 50 积分；混元生3D 免费包中 Hy3D 3.6、3.6 flash、Texture 3.6、Texture 3.6 flash、UV 3.0、UV 4.0、Polygen Image 3.0、Polygen Mesh 3.0、Polygen Image 3.0 flash、Polygen Mesh 3.0 flash 为 500 积分，其余 Hy3D 3.1/3.0/Express/Component/Format/Motion/Retopology/Rigging/Texture/UV/Polygen Image/Polygen Mesh 为 100 积分，均 1 年有效 | 本期活动时间截至 2026-12-31（TokenHub 新人免费体验包文档，2026-12-07 更新）；单项额度有效期 1 年，自领取（或首次调用自动领取）起算，到期未用自动失效 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（203 条可用）。
+见 [DEALS.md](DEALS.md)（200 条可用）。
 
 ## 怎么用
 
