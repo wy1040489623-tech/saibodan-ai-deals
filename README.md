@@ -2,22 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2026-12-25** · 可用福利 **200** 条
+**今日：2026-12-26** · 可用福利 **201** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2026-12-25.json](data/2026-12-25.json)
+- 今日数据：[data/2026-12-26.json](data/2026-12-26.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| 腾讯混元大模型 | 腾讯混元大模型 腾讯云 TokenHub 新用户免费 100 万 tokens（语言模型与多模态理解模型，1 年有效） | 语言模型与多模态理解模型各 100 万 Tokens 免费体验额度，有效期 1 年；生视频 YT-Video-HumanActor 50 积分；混元生3D 免费包中 Hy3D 3.6、3.6 flash、Texture 3.6、Texture 3.6 flash、UV 3.0、UV 4.0、Polygen Image 3.0、Polygen Mesh 3.0、Polygen Image 3.0 flash、Polygen Mesh 3.0 flash 为 500 积分，其余 Hy3D 3.1/3.0/Express/Component/Format/Motion/Retopology/Rigging/Texture/UV/Polygen Image/Polygen Mesh 为 100 积分，均 1 年有效 | 本期活动时间截至 2026-12-31（TokenHub 新人免费体验包文档，2026-12-07 更新）；单项额度有效期 1 年，自领取（或首次调用自动领取）起算，到期未用自动失效 |
+| AMD Radeon Cloud | AMD Token Factory 共享模型 API 免费（不消耗 credits） | 共享模型 API 免费、不扣 credits：一把 rc- 开头 API Key 覆盖全部模型，每日用量上限按账户以点数（pts）计、北京时间 0 点重置；官方模型目录（Last updated 2026-12-25）含 DeepSeek-V4-Flash、DeepSeek-V4.1-Flash、Qwen3.8-Flash-Next、Qwen3.8-27B、ROCm-Handbook-27B、Qwen4-35B-A3B、GLM-5.3-Flash、MiMo-V2.6-Flash、Hy4.1-flash（旧名 Hy4-flash 仍可用）、Muse-Glimmer-1.5-30B、MiniCPM5-2B、MiniCPM-V-4.7-1B / 35B-A3B、Gemma-4-31B-IT、Qwen3-Embedding-8B、MinerU2.5-Pro、OmniVoice，以及 Clef / d3 / d3-flash 专用端点（d3 与 d3-flash 将于 2026-12-31 16:00 UTC / 北京时间 2027-01-01 00:00 退役；DeepSeek-V4-Flash-Vision-Exp 与 Inkling-2-Mini 已标 Retired） | 官方未写整体截止日；d3 与 d3-flash 将于 2026-12-31 16:00 UTC（北京时间 2027-01-01 00:00）退役；以 GET /v1/models 实时清单为准 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（200 条可用）。
+见 [DEALS.md](DEALS.md)（201 条可用）。
 
 ## 怎么用
 
