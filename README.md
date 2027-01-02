@@ -2,22 +2,22 @@
 
 > 每天核验、每天更新的 AI 免费福利台账。只收录公开可领的免费额度、试用、折扣与活动，链接直达官方页面。
 
-**今日：2027-01-01** · 可用福利 **226** 条
+**今日：2027-01-02** · 可用福利 **230** 条
 
 - 网站：https://saibodan.com
 - RSS 订阅：https://saibodan.com/rss/
 - 最新数据：[data/latest.json](data/latest.json)
-- 今日数据：[data/2027-01-01.json](data/2027-01-01.json)
+- 今日数据：[data/2027-01-02.json](data/2027-01-02.json)
 
 ## 今日重点
 
 | 平台 | 福利 | 能拿到 | 截止 |
 | :-- | :-- | :-- | :-- |
-| OpenAI | ChatGPT Plus / Business Standard 假日限免 Skydive（每周 60 分钟） | 每周最多 60 分钟 Skydive 免费试用（Default 速度），可语音或打字让它操作电脑上的应用 | 2027-01-02（太平洋时间 10:00 截止） |
+| Anthropic | Anthropic Claude for Open Source：开源贡献者免费 6 个月 Claude Ultra | 免费 6 个月 Claude Ultra（最高档个人订阅）；期满后付费用户按原方案原价续订，免费账号回到免费档 | 官方未写申请截止日；6 个月免费自获批起算，期满前会邮件通知，未取消付费方案则按原方案与原价恢复 |
 
 ## 全部福利
 
-见 [DEALS.md](DEALS.md)（226 条可用）。
+见 [DEALS.md](DEALS.md)（230 条可用）。
 
 ## 怎么用
 
